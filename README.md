@@ -169,6 +169,10 @@ The frozen design weights the data loss with a centered Gaussian in the Fourier 
 
 Outcome A: no variant halves the start FE (largest reduction 24% on real and 28% on complex objects) and the frozen design stays. The spread between starts and the advantage of FE-softmax over a single start persist under every weight. Details: [`docs/SPECTRAL_ABLATION_RESULTS.md`](docs/SPECTRAL_ABLATION_RESULTS.md). Code: `unweighted_final_frac` in `pr_uq/optim/trainer.py`, `configs/spectral_ablation/`, `scripts/spectral_ablation_report.py`, `tests/test_spectral_ablation.py`; results in `results/spectral_ablation/`.
 
+## Loss-form ablation (development images)
+
+Does an amplitude loss, the misfit that FE measures, make the starts fit the measurement much better than the frozen intensity loss, and does the multi-start gain remain? Ten runs on the 8 development images: the frozen design and an amplitude loss with the frozen spectral weight or without weight at three scales. Plan: [`LOSS_ABLATION_PLAN.md`](LOSS_ABLATION_PLAN.md), tag `loss-ablation-plan-v1`; configurations `configs/loss_ablation/`, scales `results/loss_ablation/scale.json` (`scripts/loss_ablation_scale.py`), report `scripts/loss_ablation_report.py`, tests `tests/test_loss_ablation.py`. The amplitude loss is `amplitude_l2` in `pr_uq/losses/data_loss.py`; the default data loss is unchanged.
+
 ## Study 3: Poisson noise and a second untrained solver
 
 The third study asks whether the FE protocol still helps under Poisson noise, whether it helps a second, independently published untrained solver (Net-ADM, Ma et al. 2024, re-implemented in `pr_uq/baselines/netadm.py`), and how both solvers compare with the strongest classical method at equal wall time. Its images are new: positions 200 to 399 of the held-out permutation (`splits/mnist_test_heldout3_indices.csv`), 50 real and 50 complex objects, at two noise levels.

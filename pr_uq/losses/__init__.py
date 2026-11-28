@@ -4,6 +4,7 @@ from .data_loss import (
     magnitude_l2,
     log_magnitude_l2,
     poisson_nll,
+    amplitude_l2,
     build_data_loss,
 )
 from .regularization import (
@@ -22,6 +23,7 @@ __all__ = [
     "magnitude_l2",
     "log_magnitude_l2",
     "poisson_nll",
+    "amplitude_l2",
     "build_data_loss",
     "total_variation",
     "phase_l2",
