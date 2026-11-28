@@ -1,0 +1,38 @@
+{
+ "images": 300,
+ "height_median": 20.0,
+ "height_range": [
+  13,
+  20
+ ],
+ "width_median": 16.0,
+ "width_range": [
+  4,
+  20
+ ],
+ "larger_extent_median": 20.0,
+ "larger_extent_range": [
+  20,
+  20
+ ],
+ "N_over_larger_extent_median": 3.2,
+ "autocorrelation_points_needed_median": 39.0,
+ "Np=3e+04": {
+  "total_median": 1324371.5,
+  "total_range": [
+   488372.90625,
+   5254522.0
+  ],
+  "outer_mean_count_median": 28.797216415405273,
+  "fraction_pixels_below_one_count_median": 0.060546875
+ },
+ "Np=3e+03": {
+  "total_median": 132437.15625,
+  "total_range": [
+   48837.296875,
+   525452.125
+  ],
+  "outer_mean_count_median": 2.8797216415405273,
+  "fraction_pixels_below_one_count_median": 0.3809814453125
+ }
+}

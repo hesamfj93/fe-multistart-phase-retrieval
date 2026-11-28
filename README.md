@@ -2,7 +2,7 @@
 
 Code, configurations, frozen analysis plans, index lists and per-image results for the manuscript
 
-> H. Faraji, "When Does Fourier-Error-Guided Multi-Start Selection Help? Evidence and Limitations in Untrained-Network Phase Retrieval," manuscript in preparation, 2026.
+> H. Faraji, "Multiple Random Starts in Untrained-Network Phase Retrieval: Fourier-Error Selection Helps, but the Strongest Classical Baselines Remain Better," manuscript in preparation, 2026.
 
 An untrained network recovers an image from the magnitude of its 2× oversampled Fourier transform. Independent random starts converge to solutions of different quality. This code runs K = 5 starts per measurement, aligns them for the trivial ambiguities (global phase, translation, conjugate twin) and scores them by their Fourier error (FE), the relative misfit to the measured magnitude. Two rules follow:
 
@@ -157,6 +157,8 @@ RAAR with shrinkwrap recovers 25 of the 100 images exactly and fails on 29; FE-s
 - **RAAR with shrinkwrap at equal wall time** (complex objects, held-out ranks 100 to 199): with 45 starts, the wall time of FE-softmax, RAAR with shrinkwrap was exact on 47 images, failed on 6 and was better than FE-softmax on 91 (laptop GPU, same device as the stored runs; an earlier CPU run gave 46, 5 and 90). Post hoc; C8 stays as reported. [`docs/STAGE3_EQUAL_COMPUTE.md`](docs/STAGE3_EQUAL_COMPUTE.md), `configs/stage3_complex_heldout_raar45.yaml`, `scripts/stage3_equal_compute_report.py`, `results/stage3_complex_heldout_raar45_gpu/`, `results/stage3_complex_heldout_raar45/`, `scripts/raar_rounding_sensitivity.py`.
 - **Outlier rule of Hong et al. (2026)** on the stored starts of both studies: a MAD test on each start's squared residual, then a uniform mean. It matched the plain mean of the aligned starts and was 1.1 dB below FE-softmax in both studies. Post hoc, no new reconstruction. [`docs/POSTHOC_EOR_RULE.md`](docs/POSTHOC_EOR_RULE.md), `scripts/posthoc_eor_rule.py`, `results/posthoc_eor/`.
 - **Capacity test** (8 development images): the frozen generator fitted directly to the ground truth reaches about 44 dB and a median FE of 0.014 to 0.017, so the FE floor of about 0.2 of the reconstructions is not a capacity limit. [`docs/CAPACITY_TEST.md`](docs/CAPACITY_TEST.md), `scripts/capacity_test.py`, `results/capacity_test/`.
+
+- **Robust estimates, image-level signals, gain predictors, digit extent and photon counts** (stored results only): Hodges-Lehmann estimates with Wilcoxon-based intervals, and Wilcoxon tests that keep zero differences (Pratt), change none of the 57 confirmatory decisions; the FE of the fused result keeps its correlation with error after conditioning on the disagreement between starts (partial Spearman 0.69 to 0.81), and a PRTF-based agreement score ranks images worse than FE in seven of eight runs; the gain of selection over a random start follows the spread of the start PSNRs and the within-image FE ranking (pooled R^2 0.66); the digits span at most 20 pixels, so N = 64 samples them at 3.2 per axis; median photon totals of Study 3 are 1.3e6 and 1.3e5 per pattern. `scripts/posthoc_review7.py`, `results/posthoc_review7/`, `paper/tmlr_review7_tables.py`. Figure 1 of the manuscript shows the Study 1 images at the 10th, 50th and 90th percentile of FE-softmax PSNR with the lowest-FE of five HIO starts: `paper/make_tmlr_quantile_example.py`.
 
 ## Spectral-weight ablation (development images)
 
