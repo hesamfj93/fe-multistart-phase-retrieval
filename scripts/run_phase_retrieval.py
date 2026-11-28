@@ -321,6 +321,14 @@ def process_image(sample, rank, cfg, device, out_dir, logger) -> dict:
                 s_k = ssim(aln, img.to(torch.complex64))
             torch.save({"recon": recon.detach().cpu(), "seed": seed_k,
                         "runtime_s": log.runtime_s, "psnr": p_k, "ssim": s_k}, mc)
+            if cfg["experiment"].get("save_member_logs", False) and hasattr(log, "steps"):
+                # optimization trajectory of this start (loss-form ablation); diagnostic only
+                (img_dir / "member_logs").mkdir(exist_ok=True)
+                (img_dir / "member_logs" / f"member_{k:02d}.json").write_text(json.dumps({
+                    "seed": seed_k, "steps": log.steps, "loss_data": log.loss_data, "loss_total": log.loss_total,
+                    "psnr_curve": log.psnr_curve, "fe_curve_vs_gt_magnitude": log.fourier_err_curve,
+                    "grad_norm": log.grad_norm, "clipped_iterations": log.clipped_iterations,
+                    "iterations": trainer_cfg.iterations}, indent=1), encoding="utf-8")
             recons.append(recon); seeds.append(seed_k); runtimes.append(log.runtime_s)
             member_psnr.append(p_k); member_ssim.append(s_k)
             logger.info(f"[{img_id}] member {k+1}/{K} done | seed={seed_k} "

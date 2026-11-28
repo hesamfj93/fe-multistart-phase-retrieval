@@ -1,12 +1,13 @@
-# Loss-form ablation on the 8 development images. Plan: LOSS_ABLATION_PLAN.md
+# Loss-form ablation on the 8 development images. Plan: LOSS_ABLATION_PLAN.md (version 2)
 # Object model: complex. Variant: amp, amplitude loss times c_w = 0.29, frozen spectral weight.
-# Identical to configs/stage3_complex_dev.yaml except experiment.name, experiment.output_dir and trainer: data_loss=amplitude_l2, data_loss_scale=0.29.
+# Identical to configs/stage3_complex_dev.yaml except experiment.name, experiment.output_dir, experiment.save_member_logs and trainer: data_loss=amplitude_l2, data_loss_scale=0.29.
 experiment:
   name: loss_ablation_complex_amp
   output_dir: results/loss_ablation/complex_amp
   seed: 0
   device: auto
   cleanup_member_cache: true
+  save_member_logs: true
 dataset:
   name: mnist
   split: test

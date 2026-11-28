@@ -22,6 +22,7 @@ SCALE = json.loads((REPO / "results" / "loss_ablation" / "scale.json").read_text
 C, CW = SCALE["c"], SCALE["c_w"]
 _r = lambda x: float(f"{x:.2g}")  # noqa: E731
 MODS = {"frozen": {},
+        "intflat": {"use_spectral_annealing": False},
         "amp": {"data_loss": "amplitude_l2", "data_loss_scale": CW},
         "ampflat01": {"data_loss": "amplitude_l2", "data_loss_scale": _r(0.1 * C), "use_spectral_annealing": False},
         "ampflat": {"data_loss": "amplitude_l2", "data_loss_scale": C, "use_spectral_annealing": False},
@@ -72,6 +73,9 @@ def test_frozen_design_reproduces_its_loss_trajectory_from_before_the_change():
     rec, log = train_member(EnsembleMember(MemberSpec(out_h=32, out_w=32, seed=0), device="cpu"), y, tc, device="cpu")
     assert np.allclose(log.loss_total, ref["loss_total"], rtol=1e-4, atol=0)
     assert float(rec.abs().sum()) == pytest.approx(ref["recon_abs_sum"], rel=1e-4)
+    # diagnostics of version 2 of the plan: recorded, without changing the trajectory above
+    assert len(log.grad_norm) == len(log.steps) == 20 and all(g > 0 for g in log.grad_norm)
+    assert 0 <= log.clipped_iterations <= 20
 
 
 @pytest.mark.parametrize("otype", ["real", "complex"])
@@ -81,6 +85,7 @@ def test_ablation_config_differs_from_base_only_where_declared(otype, variant):
     cfg = yaml.safe_load((REPO / "configs" / "loss_ablation" / f"{otype}_{variant}.yaml").read_text(encoding="utf-8"))
     assert cfg["dataset"]["protocol_split"] == "dev" and cfg["dataset"]["n_images"] == 8
     assert cfg["experiment"]["output_dir"] == f"results/loss_ablation/{otype}_{variant}"
+    assert cfg["experiment"]["save_member_logs"] is True
     expected = copy.deepcopy(base)
     expected["trainer"].update(MODS[variant])
     for c in (cfg, expected):
@@ -108,8 +113,9 @@ def _report():
 
 def test_decision_rule(tmp_path):
     R = _report()
-    assert R.VARIANTS == ("frozen", "amp", "ampflat01", "ampflat", "ampflat10")
-    base = {"frozen": (0.25, 16.0), "amp": (0.24, 16.2), "ampflat10": (0.10, 17.5), "ampflat01": (0.10, 17.2)}
+    assert R.VARIANTS == ("frozen", "intflat", "amp", "ampflat01", "ampflat", "ampflat10")
+    assert R.CANDIDATES == ("amp", "ampflat01", "ampflat", "ampflat10")
+    base = {"frozen": (0.25, 16.0), "intflat": (0.10, 19.0), "amp": (0.24, 16.2), "ampflat10": (0.10, 17.5), "ampflat01": (0.10, 17.2)}
     for t in R.TYPES:
         for v, (fe, ps) in base.items():
             _fake_run(tmp_path, f"{t}_{v}", fe, ps)
@@ -123,6 +129,7 @@ def test_decision_rule(tmp_path):
     assert d["variants"]["ampflat10"]["qualifies"] is True    # FE 0.10 <= 0.125 and +1.5 dB on both
     assert d["variants"]["ampflat01"]["qualifies"] is True    # +1.2 dB on both
     assert d["outcome"] == "B" and d["selected"] == "ampflat10"
+    assert "intflat" not in d["variants"]                    # a reference, never a candidate
     d = R.decide(s, {"real": 1.3, "complex": 1.3})            # a larger noise reference raises the bar
     assert d["variants"]["ampflat01"]["qualifies"] is False and d["variants"]["ampflat10"]["qualifies"] is True
     assert s["real"]["frozen"]["mean_gain_selection_vs_mean_start_db"] == pytest.approx(2.0)
@@ -132,11 +139,27 @@ def test_nonfinite_starts_and_incomplete_variants(tmp_path):
     R = _report()
     _fake_run(tmp_path, "x", 0.25, 16.0)
     m = json.loads((tmp_path / "x/per_image/image_00000/metrics.json").read_text())
-    m["member_psnr"][2] = float("nan"); m["member_fe"][2] = float("inf")
+    m["member_psnr"][2] = float("nan"); m["member_fe"][2] = float("nan")
     (tmp_path / "x/per_image/image_00000/metrics.json").write_text(json.dumps(m))
     x = R.summarize(R.load_run(tmp_path / "x"))
-    assert x["nonfinite_starts"] == 1 and np.isfinite(x["mean_start_psnr"])
+    assert x["nonfinite_starts"] == 1 and np.isfinite(x["mean_start_psnr"]) and x["start_failures"] >= 1
+    y = R.summarize(R.load_run(tmp_path / "x"), drop_nonfinite=True)
+    assert y["n_starts"] == 39 and y["mean_start_psnr"] > x["mean_start_psnr"]
     s = {t: {v: x for v in R.VARIANTS} for t in R.TYPES}
     s["complex"]["amp"] = None
     d = R.decide(s, {"real": 0.0, "complex": 0.0})
     assert d["variants"]["amp"] == {"incomplete": True, "qualifies": False}
+
+
+def test_trajectory_summary(tmp_path):
+    R = _report()
+    d = tmp_path / "run" / "per_image" / "image_00000" / "member_logs"
+    d.mkdir(parents=True)
+    for k in range(2):
+        (d / f"member_{k:02d}.json").write_text(json.dumps({
+            "seed": k, "steps": [0, 150, 299], "loss_data": [1, 0.5, 0.2], "loss_total": [1, 0.5, 0.2],
+            "psnr_curve": [10, 15, 20], "fe_curve_vs_gt_magnitude": [0.9, 0.5, 0.3 + 0.1 * k],
+            "grad_norm": [2.0, 1.5, 0.5], "clipped_iterations": 100 * (k + 1), "iterations": 300}))
+    t = R.trajectories(tmp_path / "run")
+    assert t["n_starts"] == 2 and t["mean_start_fe"][-1] == pytest.approx(0.35)
+    assert t["mean_clipped_fraction"] == pytest.approx(0.5) and t["median_last_grad_norm"] == pytest.approx(0.5)

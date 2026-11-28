@@ -117,6 +117,10 @@ class TrainerLog:
     # Optional GT-evaluated curves (populated only if `gt` is passed to train_member)
     psnr_curve: list[float] = field(default_factory=list)
     fourier_err_curve: list[float] = field(default_factory=list)
+    # Diagnostics (loss-form ablation): gradient norm before clipping at the logged steps, and the
+    # number of iterations in which clipping was active. They do not change the optimization.
+    grad_norm: list[float] = field(default_factory=list)
+    clipped_iterations: int = 0
     runtime_s: float = 0.0
 
 
@@ -222,6 +226,8 @@ def train_member(
     best_recon: torch.Tensor | None = None
 
     t0 = time.perf_counter()
+    clipped = None   # on-device counter of clipped iterations (no host sync inside the loop)
+    gnorm = None
     for step in range(config.iterations):
         opt_theta.zero_grad(set_to_none=True)
         if opt_z is not None:
@@ -280,9 +286,11 @@ def train_member(
 
         # Gradient clip
         if config.grad_clip is not None and config.grad_clip > 0:
-            torch.nn.utils.clip_grad_norm_(
+            gnorm = torch.nn.utils.clip_grad_norm_(
                 list(member.parameters()), max_norm=config.grad_clip
             )
+            hit = (gnorm > config.grad_clip).to(torch.int64)
+            clipped = hit if clipped is None else clipped + hit
 
         opt_theta.step()
         if opt_z is not None:
@@ -312,6 +320,8 @@ def train_member(
             log.loss_total.append(float(L.detach().item()))
             log.sigma.append(annealer._cached_sigma if w_spec is not None else 0.0)
             log.beta.append(float(beta))
+            if gnorm is not None:
+                log.grad_norm.append(float(gnorm))
             if gt is not None:
                 with torch.no_grad():
                     from ..metrics.alignment import align_to_gt
@@ -344,6 +354,7 @@ def train_member(
                     best_recon = x_net.detach().clone()
 
     log.runtime_s = time.perf_counter() - t0
+    log.clipped_iterations = int(clipped.item()) if clipped is not None else 0
     config.iterations_done = config.iterations
 
     # Final reconstruction

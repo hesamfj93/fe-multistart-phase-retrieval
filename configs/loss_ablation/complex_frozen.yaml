@@ -1,12 +1,13 @@
-# Loss-form ablation on the 8 development images. Plan: LOSS_ABLATION_PLAN.md
+# Loss-form ablation on the 8 development images. Plan: LOSS_ABLATION_PLAN.md (version 2)
 # Object model: complex. Variant: frozen, frozen design, intensity loss with the narrowing spectral weight (rerun in the session of this ablation).
-# Identical to configs/stage3_complex_dev.yaml except experiment.name, experiment.output_dir and trainer: none.
+# Identical to configs/stage3_complex_dev.yaml except experiment.name, experiment.output_dir, experiment.save_member_logs and trainer: none.
 experiment:
   name: loss_ablation_complex_frozen
   output_dir: results/loss_ablation/complex_frozen
   seed: 0
   device: auto
   cleanup_member_cache: true
+  save_member_logs: true
 dataset:
   name: mnist
   split: test

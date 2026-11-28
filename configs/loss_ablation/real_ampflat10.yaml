@@ -1,12 +1,13 @@
-# Loss-form ablation on the 8 development images. Plan: LOSS_ABLATION_PLAN.md
+# Loss-form ablation on the 8 development images. Plan: LOSS_ABLATION_PLAN.md (version 2)
 # Object model: real. Variant: ampflat10, amplitude loss times 10c = 0.73, no spectral weight.
-# Identical to configs/stage2_mnist_dev8.yaml except experiment.name, experiment.output_dir and trainer: data_loss=amplitude_l2, data_loss_scale=0.73, use_spectral_annealing=False.
+# Identical to configs/stage2_mnist_dev8.yaml except experiment.name, experiment.output_dir, experiment.save_member_logs and trainer: data_loss=amplitude_l2, data_loss_scale=0.73, use_spectral_annealing=False.
 experiment:
   name: loss_ablation_real_ampflat10
   output_dir: results/loss_ablation/real_ampflat10
   seed: 0
   device: auto
   cleanup_member_cache: true
+  save_member_logs: true
 dataset:
   name: mnist
   split: test
