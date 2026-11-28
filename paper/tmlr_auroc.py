@@ -62,7 +62,8 @@ def main() -> None:
                 boots.append(auroc(fe[idx], f))
         lo, hi = np.percentile(boots, [2.5, 97.5])
         res[name] = {"n": n, "failures": k, "auroc": a, "ci95": [float(lo), float(hi)]}
-        rows.append(f"{name} & {n} & {k} & {a:.2f} & [{lo:.2f}, {hi:.2f}] \\\\")
+        # fewer than eight failures: AUROC and interval rest on too few failures and are not shown
+        rows.append(f"{name} & {n} & {k} & {a:.2f} & [{lo:.2f}, {hi:.2f}] \\\\" if k >= 8 else f"{name} & {n} & {k} & n/a & n/a \\\\")
         print(f"{name:34s} n={n:3d} failures={k:2d} AUROC={a:.2f} [{lo:.2f}, {hi:.2f}]")
     (REPO / "paper" / "tmlr_auroc.json").write_text(json.dumps(res, indent=2))
     (REPO / "paper" / "tmlr_supp").mkdir(exist_ok=True)

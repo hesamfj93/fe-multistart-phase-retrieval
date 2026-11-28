@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Post hoc analyses requested in the fifth review, from the stored starts only (no new runs).
+"""Post hoc sensitivity analyses (temperature, number of starts, PSNR inside the object), from the stored starts only (no new runs).
 
 Not part of any analysis plan. For the held-out runs of our solver and Net-ADM in Studies 1 to 3,
 from members.npz (five raw starts, their FE against the measurement, the ground truth):
@@ -14,7 +14,7 @@ from members.npz (five raw starts, their FE against the measurement, the ground 
 PSNR as in the runner (real objects: real part of the aligned image; complex objects: complex PSNR),
 capped at 60 dB. Differences are paired over images with a t-based 95% CI.
 
-    python scripts/posthoc_review5.py --out results/posthoc_review5
+    python scripts/posthoc_sensitivity.py --out results/posthoc_sensitivity
 """
 from __future__ import annotations
 
@@ -131,7 +131,7 @@ def main() -> int:
         summary[name] = s
         print(name, json.dumps({k: s[k] for k in ("images", "check_T005_max_abs_diff_db", "check_k5_selection_max_abs_diff_db")}))
     (out / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    lines = ["# Post hoc analyses of the fifth review (stored starts, no new runs)", "",
+    lines = ["# Post hoc sensitivity analyses (stored starts, no new runs)", "",
              "## FE-softmax temperature: mean PSNR (dB)", "",
              "| run | " + " | ".join(f"T={T}" for T in TEMPS) + " | uniform | K=1 |", "|---|" + "--:|" * (len(TEMPS) + 2)]
     for n, s in summary.items():

@@ -1,18 +1,18 @@
 #!/usr/bin/env python
-"""Post hoc decomposition of the multi-start gain (sixth review), from stored results only.
+"""Post hoc decomposition of the multi-start gain, from stored results only.
 
 For the eight runs of our solver and Net-ADM in Studies 1 to 3, per image:
   random   expected PSNR of one random start (mean of the five start PSNRs)
   K=1      start 0
   select   lowest-FE start
-  equal    equal weights on the alignment to the lowest-FE start (from results/posthoc_review5)
+  equal    equal weights on the alignment to the lowest-FE start (from results/posthoc_sensitivity)
   softmax  FE-softmax (T = 0.05)
   oracle   best start by PSNR (needs the ground truth)
 Paired differences with t-based 95% CIs: select - random (choosing by FE), equal - random
 (averaging), softmax - equal (FE weights on top of averaging), oracle - random (room left).
 PSNR capped at 60 dB. Not part of any analysis plan.
 
-    python scripts/posthoc_decomposition.py --out results/posthoc_review6
+    python scripts/posthoc_decomposition.py --out results/posthoc_decomposition
 """
 import argparse
 import json
@@ -25,7 +25,7 @@ from scipy import stats
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
-from posthoc_review5 import RUNS, CAP, load, fused, score  # noqa: E402
+from posthoc_sensitivity import RUNS, CAP, load, fused, score  # noqa: E402
 
 
 def ci(d):

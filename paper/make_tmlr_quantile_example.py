@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Figure 1 of the TMLR manuscript (seventh review): held-out images at three PSNR quantiles.
+"""Figure 1 of the TMLR manuscript: held-out images at three PSNR quantiles.
 
 Rule, fixed before the figure was drawn: among the 100 held-out images of Study 1, the images
 whose FE-softmax PSNR is closest to the 10th, 50th and 90th percentile of the study (ties: lowest

@@ -1,15 +1,15 @@
 #!/usr/bin/env python
-"""Rows of the appendix tables for the post hoc analyses of the fifth review
-(results/posthoc_review5/summary.json, from scripts/posthoc_review5.py).
+"""Rows of the appendix tables for the post hoc sensitivity analyses
+(results/posthoc_sensitivity/summary.json, from scripts/posthoc_sensitivity.py).
 
-    python paper/tmlr_review5_tables.py
+    python paper/tmlr_sensitivity_tables.py
 """
 import json
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "paper" / "tmlr_supp"
-s = json.loads((REPO / "results/posthoc_review5/summary.json").read_text())
+s = json.loads((REPO / "results/posthoc_sensitivity/summary.json").read_text())
 TEMPS = ("0.01", "0.02", "0.05", "0.1", "0.2", "0.5", "uniform")
 LABEL = {"S1 real, no noise": "1, ours, real, none", "S2 complex, no noise": "2, ours, complex, none",
          "S3 ours real, moderate": "3, ours, real, moderate", "S3 ours real, strong": "3, ours, real, strong",

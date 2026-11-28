@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Post hoc analyses requested in the seventh review, from stored results only (no new runs).
+"""Post hoc robustness analyses, from stored results only (no new runs).
 
 Not part of any analysis plan.
 
@@ -27,7 +27,7 @@ Not part of any analysis plan.
 
 PSNR capped at 60 dB as in the reports.
 
-    python scripts/posthoc_review7.py --out results/posthoc_review7
+    python scripts/posthoc_robustness.py --out results/posthoc_robustness
 """
 from __future__ import annotations
 
