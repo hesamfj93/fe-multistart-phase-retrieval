@@ -1,0 +1,303 @@
+11:54:09 INFO    pr_run | Device: cuda | split: heldout3 | output: C:\Users\PcKala.org\phase_retrieval_untrained\fe-multistart-realnn\results\study3_realnn\real_oursnn_moderate
+11:54:09 INFO    pr_run | 50 images, K=5, T=0.05, overlap_with_dev=[]
+11:54:27 INFO    pr_run | [image_09907] member 1/5 done | seed=0 | PSNR=19.74 | 18.7s
+11:54:45 INFO    pr_run | [image_09907] member 2/5 done | seed=1 | PSNR=19.21 | 17.8s
+11:55:04 INFO    pr_run | [image_09907] member 3/5 done | seed=2 | PSNR=19.00 | 18.5s
+11:55:21 INFO    pr_run | [image_09907] member 4/5 done | seed=3 | PSNR=20.51 | 17.5s
+11:55:40 INFO    pr_run | [image_09907] member 5/5 done | seed=4 | PSNR=18.88 | 18.7s
+11:55:41 INFO    pr_run | [image_09907] OK | best-FE member=3 | k1=19.74 fe_softmax=20.08 best_single_by_fe=20.51 | 92.2s
+11:55:59 INFO    pr_run | [image_01711] member 1/5 done | seed=0 | PSNR=17.90 | 17.7s
+11:56:17 INFO    pr_run | [image_01711] member 2/5 done | seed=1 | PSNR=16.09 | 18.5s
+11:56:35 INFO    pr_run | [image_01711] member 3/5 done | seed=2 | PSNR=18.83 | 17.5s
+11:56:53 INFO    pr_run | [image_01711] member 4/5 done | seed=3 | PSNR=18.05 | 18.5s
+11:57:11 INFO    pr_run | [image_01711] member 5/5 done | seed=4 | PSNR=18.78 | 17.8s
+11:57:11 INFO    pr_run | [image_01711] OK | best-FE member=2 | k1=17.90 fe_softmax=19.19 best_single_by_fe=18.83 | 90.3s
+11:57:29 INFO    pr_run | [image_08379] member 1/5 done | seed=0 | PSNR=13.84 | 17.9s
+11:57:47 INFO    pr_run | [image_08379] member 2/5 done | seed=1 | PSNR=13.80 | 17.3s
+11:58:04 INFO    pr_run | [image_08379] member 3/5 done | seed=2 | PSNR=15.43 | 17.6s
+11:58:21 INFO    pr_run | [image_08379] member 4/5 done | seed=3 | PSNR=13.94 | 17.2s
+11:58:39 INFO    pr_run | [image_08379] member 5/5 done | seed=4 | PSNR=14.33 | 17.5s
+11:58:39 INFO    pr_run | [image_08379] OK | best-FE member=0 | k1=13.84 fe_softmax=14.76 best_single_by_fe=13.84 | 87.8s
+11:58:57 INFO    pr_run | [image_08766] member 1/5 done | seed=0 | PSNR=15.49 | 18.0s
+11:59:15 INFO    pr_run | [image_08766] member 2/5 done | seed=1 | PSNR=13.23 | 17.7s
+11:59:33 INFO    pr_run | [image_08766] member 3/5 done | seed=2 | PSNR=16.48 | 17.7s
+11:59:50 INFO    pr_run | [image_08766] member 4/5 done | seed=3 | PSNR=13.76 | 17.5s
+12:00:07 INFO    pr_run | [image_08766] member 5/5 done | seed=4 | PSNR=16.35 | 17.2s
+12:00:08 INFO    pr_run | [image_08766] OK | best-FE member=2 | k1=15.49 fe_softmax=16.74 best_single_by_fe=16.48 | 88.4s
+12:00:25 INFO    pr_run | [image_08528] member 1/5 done | seed=0 | PSNR=14.61 | 17.6s
+12:00:43 INFO    pr_run | [image_08528] member 2/5 done | seed=1 | PSNR=18.96 | 17.3s
+12:01:00 INFO    pr_run | [image_08528] member 3/5 done | seed=2 | PSNR=21.34 | 17.8s
+12:01:18 INFO    pr_run | [image_08528] member 4/5 done | seed=3 | PSNR=17.21 | 17.1s
+12:01:35 INFO    pr_run | [image_08528] member 5/5 done | seed=4 | PSNR=19.75 | 17.4s
+12:01:35 INFO    pr_run | [image_08528] OK | best-FE member=2 | k1=14.61 fe_softmax=21.92 best_single_by_fe=21.34 | 87.6s
+12:01:52 INFO    pr_run | [image_05750] member 1/5 done | seed=0 | PSNR=17.37 | 17.0s
+12:02:09 INFO    pr_run | [image_05750] member 2/5 done | seed=1 | PSNR=19.65 | 16.9s
+12:02:26 INFO    pr_run | [image_05750] member 3/5 done | seed=2 | PSNR=20.29 | 16.9s
+12:02:44 INFO    pr_run | [image_05750] member 4/5 done | seed=3 | PSNR=20.36 | 17.9s
+12:03:01 INFO    pr_run | [image_05750] member 5/5 done | seed=4 | PSNR=19.15 | 17.0s
+12:03:01 INFO    pr_run | [image_05750] OK | best-FE member=4 | k1=17.37 fe_softmax=19.37 best_single_by_fe=19.15 | 85.9s
+12:03:19 INFO    pr_run | [image_03602] member 1/5 done | seed=0 | PSNR=21.96 | 18.0s
+12:03:37 INFO    pr_run | [image_03602] member 2/5 done | seed=1 | PSNR=19.24 | 17.3s
+12:03:54 INFO    pr_run | [image_03602] member 3/5 done | seed=2 | PSNR=21.84 | 17.7s
+12:04:12 INFO    pr_run | [image_03602] member 4/5 done | seed=3 | PSNR=19.21 | 17.2s
+12:04:29 INFO    pr_run | [image_03602] member 5/5 done | seed=4 | PSNR=21.36 | 17.7s
+12:04:30 INFO    pr_run | [image_03602] OK | best-FE member=0 | k1=21.96 fe_softmax=21.72 best_single_by_fe=21.96 | 88.1s
+12:04:47 INFO    pr_run | [image_01031] member 1/5 done | seed=0 | PSNR=13.93 | 17.0s
+12:05:04 INFO    pr_run | [image_01031] member 2/5 done | seed=1 | PSNR=14.08 | 17.4s
+12:05:21 INFO    pr_run | [image_01031] member 3/5 done | seed=2 | PSNR=19.98 | 17.2s
+12:05:39 INFO    pr_run | [image_01031] member 4/5 done | seed=3 | PSNR=23.24 | 17.2s
+12:05:56 INFO    pr_run | [image_01031] member 5/5 done | seed=4 | PSNR=18.55 | 17.3s
+12:05:56 INFO    pr_run | [image_01031] OK | best-FE member=2 | k1=13.93 fe_softmax=19.87 best_single_by_fe=19.98 | 86.5s
+12:06:14 INFO    pr_run | [image_04223] member 1/5 done | seed=0 | PSNR=21.41 | 17.6s
+12:06:31 INFO    pr_run | [image_04223] member 2/5 done | seed=1 | PSNR=11.72 | 17.2s
+12:06:49 INFO    pr_run | [image_04223] member 3/5 done | seed=2 | PSNR=20.27 | 17.4s
+12:07:06 INFO    pr_run | [image_04223] member 4/5 done | seed=3 | PSNR=11.45 | 17.4s
+12:07:24 INFO    pr_run | [image_04223] member 5/5 done | seed=4 | PSNR=17.95 | 17.5s
+12:07:24 INFO    pr_run | [image_04223] OK | best-FE member=0 | k1=21.41 fe_softmax=20.08 best_single_by_fe=21.41 | 87.6s
+12:07:41 INFO    pr_run | [image_08946] member 1/5 done | seed=0 | PSNR=16.76 | 17.4s
+12:07:58 INFO    pr_run | [image_08946] member 2/5 done | seed=1 | PSNR=14.74 | 17.1s
+12:08:16 INFO    pr_run | [image_08946] member 3/5 done | seed=2 | PSNR=14.59 | 17.4s
+12:08:33 INFO    pr_run | [image_08946] member 4/5 done | seed=3 | PSNR=16.99 | 17.4s
+12:08:51 INFO    pr_run | [image_08946] member 5/5 done | seed=4 | PSNR=15.22 | 17.5s
+12:08:51 INFO    pr_run | [image_08946] OK | best-FE member=3 | k1=16.76 fe_softmax=16.54 best_single_by_fe=16.99 | 87.1s
+12:09:08 INFO    pr_run | [image_04463] member 1/5 done | seed=0 | PSNR=14.95 | 17.3s
+12:09:26 INFO    pr_run | [image_04463] member 2/5 done | seed=1 | PSNR=13.79 | 17.7s
+12:09:43 INFO    pr_run | [image_04463] member 3/5 done | seed=2 | PSNR=14.64 | 17.2s
+12:10:01 INFO    pr_run | [image_04463] member 4/5 done | seed=3 | PSNR=16.05 | 17.6s
+12:10:19 INFO    pr_run | [image_04463] member 5/5 done | seed=4 | PSNR=13.29 | 17.9s
+12:10:19 INFO    pr_run | [image_04463] OK | best-FE member=0 | k1=14.95 fe_softmax=15.52 best_single_by_fe=14.95 | 88.0s
+12:10:36 INFO    pr_run | [image_08269] member 1/5 done | seed=0 | PSNR=15.33 | 17.4s
+12:10:54 INFO    pr_run | [image_08269] member 2/5 done | seed=1 | PSNR=19.49 | 17.5s
+12:11:12 INFO    pr_run | [image_08269] member 3/5 done | seed=2 | PSNR=17.31 | 17.5s
+12:11:29 INFO    pr_run | [image_08269] member 4/5 done | seed=3 | PSNR=15.61 | 17.7s
+12:11:47 INFO    pr_run | [image_08269] member 5/5 done | seed=4 | PSNR=18.46 | 17.4s
+12:11:47 INFO    pr_run | [image_08269] OK | best-FE member=4 | k1=15.33 fe_softmax=19.25 best_single_by_fe=18.46 | 87.8s
+12:12:04 INFO    pr_run | [image_06943] member 1/5 done | seed=0 | PSNR=15.74 | 17.1s
+12:12:22 INFO    pr_run | [image_06943] member 2/5 done | seed=1 | PSNR=20.93 | 17.7s
+12:12:39 INFO    pr_run | [image_06943] member 3/5 done | seed=2 | PSNR=20.52 | 17.3s
+12:12:57 INFO    pr_run | [image_06943] member 4/5 done | seed=3 | PSNR=22.32 | 17.8s
+12:13:14 INFO    pr_run | [image_06943] member 5/5 done | seed=4 | PSNR=15.72 | 17.1s
+12:13:14 INFO    pr_run | [image_06943] OK | best-FE member=1 | k1=15.74 fe_softmax=21.45 best_single_by_fe=20.93 | 87.3s
+12:13:32 INFO    pr_run | [image_04700] member 1/5 done | seed=0 | PSNR=18.04 | 17.7s
+12:13:49 INFO    pr_run | [image_04700] member 2/5 done | seed=1 | PSNR=17.51 | 16.9s
+12:14:06 INFO    pr_run | [image_04700] member 3/5 done | seed=2 | PSNR=16.64 | 17.3s
+12:14:23 INFO    pr_run | [image_04700] member 4/5 done | seed=3 | PSNR=17.75 | 17.1s
+12:14:41 INFO    pr_run | [image_04700] member 5/5 done | seed=4 | PSNR=17.63 | 17.6s
+12:14:41 INFO    pr_run | [image_04700] OK | best-FE member=4 | k1=18.04 fe_softmax=18.07 best_single_by_fe=17.63 | 86.9s
+12:14:59 INFO    pr_run | [image_07233] member 1/5 done | seed=0 | PSNR=15.85 | 17.4s
+12:15:16 INFO    pr_run | [image_07233] member 2/5 done | seed=1 | PSNR=15.10 | 17.5s
+12:15:34 INFO    pr_run | [image_07233] member 3/5 done | seed=2 | PSNR=14.64 | 17.9s
+12:15:51 INFO    pr_run | [image_07233] member 4/5 done | seed=3 | PSNR=15.22 | 17.4s
+12:16:09 INFO    pr_run | [image_07233] member 5/5 done | seed=4 | PSNR=14.99 | 17.2s
+12:16:09 INFO    pr_run | [image_07233] OK | best-FE member=4 | k1=15.85 fe_softmax=15.41 best_single_by_fe=14.99 | 87.7s
+12:16:26 INFO    pr_run | [image_06480] member 1/5 done | seed=0 | PSNR=20.26 | 17.4s
+12:16:44 INFO    pr_run | [image_06480] member 2/5 done | seed=1 | PSNR=12.55 | 17.0s
+12:17:01 INFO    pr_run | [image_06480] member 3/5 done | seed=2 | PSNR=12.87 | 17.8s
+12:17:19 INFO    pr_run | [image_06480] member 4/5 done | seed=3 | PSNR=13.97 | 17.3s
+12:17:37 INFO    pr_run | [image_06480] member 5/5 done | seed=4 | PSNR=19.65 | 17.9s
+12:17:37 INFO    pr_run | [image_06480] OK | best-FE member=0 | k1=20.26 fe_softmax=20.05 best_single_by_fe=20.26 | 87.8s
+12:17:55 INFO    pr_run | [image_07073] member 1/5 done | seed=0 | PSNR=23.50 | 17.9s
+12:18:13 INFO    pr_run | [image_07073] member 2/5 done | seed=1 | PSNR=23.11 | 18.0s
+12:18:30 INFO    pr_run | [image_07073] member 3/5 done | seed=2 | PSNR=20.81 | 17.3s
+12:18:48 INFO    pr_run | [image_07073] member 4/5 done | seed=3 | PSNR=22.19 | 17.8s
+12:19:06 INFO    pr_run | [image_07073] member 5/5 done | seed=4 | PSNR=22.58 | 17.7s
+12:19:06 INFO    pr_run | [image_07073] OK | best-FE member=0 | k1=23.50 fe_softmax=23.82 best_single_by_fe=23.50 | 89.2s
+12:19:24 INFO    pr_run | [image_04491] member 1/5 done | seed=0 | PSNR=22.03 | 17.6s
+12:19:41 INFO    pr_run | [image_04491] member 2/5 done | seed=1 | PSNR=21.47 | 17.2s
+12:19:58 INFO    pr_run | [image_04491] member 3/5 done | seed=2 | PSNR=21.16 | 17.5s
+12:20:16 INFO    pr_run | [image_04491] member 4/5 done | seed=3 | PSNR=21.35 | 17.3s
+12:20:33 INFO    pr_run | [image_04491] member 5/5 done | seed=4 | PSNR=22.24 | 17.7s
+12:20:34 INFO    pr_run | [image_04491] OK | best-FE member=0 | k1=22.03 fe_softmax=21.18 best_single_by_fe=22.03 | 87.5s
+12:20:51 INFO    pr_run | [image_01345] member 1/5 done | seed=0 | PSNR=19.36 | 17.2s
+12:21:08 INFO    pr_run | [image_01345] member 2/5 done | seed=1 | PSNR=13.98 | 17.5s
+12:21:26 INFO    pr_run | [image_01345] member 3/5 done | seed=2 | PSNR=19.28 | 17.5s
+12:21:43 INFO    pr_run | [image_01345] member 4/5 done | seed=3 | PSNR=16.44 | 17.3s
+12:22:01 INFO    pr_run | [image_01345] member 5/5 done | seed=4 | PSNR=18.36 | 17.5s
+12:22:01 INFO    pr_run | [image_01345] OK | best-FE member=0 | k1=19.36 fe_softmax=19.87 best_single_by_fe=19.36 | 87.3s
+12:22:19 INFO    pr_run | [image_00804] member 1/5 done | seed=0 | PSNR=16.71 | 17.8s
+12:22:36 INFO    pr_run | [image_00804] member 2/5 done | seed=1 | PSNR=19.40 | 17.2s
+12:22:53 INFO    pr_run | [image_00804] member 3/5 done | seed=2 | PSNR=13.65 | 17.1s
+12:23:11 INFO    pr_run | [image_00804] member 4/5 done | seed=3 | PSNR=18.25 | 17.5s
+12:23:28 INFO    pr_run | [image_00804] member 5/5 done | seed=4 | PSNR=17.42 | 17.2s
+12:23:28 INFO    pr_run | [image_00804] OK | best-FE member=3 | k1=16.71 fe_softmax=19.45 best_single_by_fe=18.25 | 87.1s
+12:23:46 INFO    pr_run | [image_09308] member 1/5 done | seed=0 | PSNR=17.35 | 17.6s
+12:24:03 INFO    pr_run | [image_09308] member 2/5 done | seed=1 | PSNR=14.32 | 17.4s
+12:24:21 INFO    pr_run | [image_09308] member 3/5 done | seed=2 | PSNR=19.56 | 17.6s
+12:24:39 INFO    pr_run | [image_09308] member 4/5 done | seed=3 | PSNR=18.97 | 18.0s
+12:24:57 INFO    pr_run | [image_09308] member 5/5 done | seed=4 | PSNR=14.31 | 17.8s
+12:24:57 INFO    pr_run | [image_09308] OK | best-FE member=2 | k1=17.35 fe_softmax=19.18 best_single_by_fe=19.56 | 88.6s
+12:25:15 INFO    pr_run | [image_01860] member 1/5 done | seed=0 | PSNR=17.55 | 17.5s
+12:25:32 INFO    pr_run | [image_01860] member 2/5 done | seed=1 | PSNR=17.05 | 17.8s
+12:25:50 INFO    pr_run | [image_01860] member 3/5 done | seed=2 | PSNR=15.63 | 17.6s
+12:26:08 INFO    pr_run | [image_01860] member 4/5 done | seed=3 | PSNR=18.96 | 18.1s
+12:26:26 INFO    pr_run | [image_01860] member 5/5 done | seed=4 | PSNR=18.62 | 17.5s
+12:26:26 INFO    pr_run | [image_01860] OK | best-FE member=4 | k1=17.55 fe_softmax=19.38 best_single_by_fe=18.62 | 88.8s
+12:26:43 INFO    pr_run | [image_01485] member 1/5 done | seed=0 | PSNR=14.65 | 17.2s
+12:27:00 INFO    pr_run | [image_01485] member 2/5 done | seed=1 | PSNR=14.89 | 17.2s
+12:27:17 INFO    pr_run | [image_01485] member 3/5 done | seed=2 | PSNR=17.92 | 17.0s
+12:27:35 INFO    pr_run | [image_01485] member 4/5 done | seed=3 | PSNR=16.08 | 17.9s
+12:27:53 INFO    pr_run | [image_01485] member 5/5 done | seed=4 | PSNR=15.87 | 17.3s
+12:27:53 INFO    pr_run | [image_01485] OK | best-FE member=2 | k1=14.65 fe_softmax=17.95 best_single_by_fe=17.92 | 87.1s
+12:28:10 INFO    pr_run | [image_06260] member 1/5 done | seed=0 | PSNR=12.41 | 17.1s
+12:28:27 INFO    pr_run | [image_06260] member 2/5 done | seed=1 | PSNR=15.54 | 16.9s
+12:28:44 INFO    pr_run | [image_06260] member 3/5 done | seed=2 | PSNR=14.50 | 17.1s
+12:29:02 INFO    pr_run | [image_06260] member 4/5 done | seed=3 | PSNR=19.49 | 17.3s
+12:29:18 INFO    pr_run | [image_06260] member 5/5 done | seed=4 | PSNR=20.11 | 16.9s
+12:29:19 INFO    pr_run | [image_06260] OK | best-FE member=3 | k1=12.41 fe_softmax=20.08 best_single_by_fe=19.49 | 85.6s
+12:29:36 INFO    pr_run | [image_09026] member 1/5 done | seed=0 | PSNR=15.13 | 17.7s
+12:29:54 INFO    pr_run | [image_09026] member 2/5 done | seed=1 | PSNR=15.80 | 17.3s
+12:30:11 INFO    pr_run | [image_09026] member 3/5 done | seed=2 | PSNR=13.30 | 17.5s
+12:30:29 INFO    pr_run | [image_09026] member 4/5 done | seed=3 | PSNR=15.21 | 17.3s
+12:30:46 INFO    pr_run | [image_09026] member 5/5 done | seed=4 | PSNR=15.68 | 17.8s
+12:30:47 INFO    pr_run | [image_09026] OK | best-FE member=1 | k1=15.13 fe_softmax=15.87 best_single_by_fe=15.80 | 87.8s
+12:31:04 INFO    pr_run | [image_07276] member 1/5 done | seed=0 | PSNR=19.85 | 17.0s
+12:31:21 INFO    pr_run | [image_07276] member 2/5 done | seed=1 | PSNR=20.81 | 17.1s
+12:31:38 INFO    pr_run | [image_07276] member 3/5 done | seed=2 | PSNR=22.35 | 17.3s
+12:31:55 INFO    pr_run | [image_07276] member 4/5 done | seed=3 | PSNR=21.43 | 17.4s
+12:32:13 INFO    pr_run | [image_07276] member 5/5 done | seed=4 | PSNR=22.28 | 17.4s
+12:32:13 INFO    pr_run | [image_07276] OK | best-FE member=3 | k1=19.85 fe_softmax=22.22 best_single_by_fe=21.43 | 86.5s
+12:32:31 INFO    pr_run | [image_05453] member 1/5 done | seed=0 | PSNR=23.06 | 17.5s
+12:32:48 INFO    pr_run | [image_05453] member 2/5 done | seed=1 | PSNR=22.77 | 17.1s
+12:33:06 INFO    pr_run | [image_05453] member 3/5 done | seed=2 | PSNR=23.28 | 17.9s
+12:33:23 INFO    pr_run | [image_05453] member 4/5 done | seed=3 | PSNR=22.82 | 17.1s
+12:33:40 INFO    pr_run | [image_05453] member 5/5 done | seed=4 | PSNR=25.41 | 17.6s
+12:33:41 INFO    pr_run | [image_05453] OK | best-FE member=3 | k1=23.06 fe_softmax=24.39 best_single_by_fe=22.82 | 87.5s
+12:33:58 INFO    pr_run | [image_02692] member 1/5 done | seed=0 | PSNR=16.60 | 17.3s
+12:34:16 INFO    pr_run | [image_02692] member 2/5 done | seed=1 | PSNR=17.98 | 17.5s
+12:34:33 INFO    pr_run | [image_02692] member 3/5 done | seed=2 | PSNR=18.23 | 17.1s
+12:34:51 INFO    pr_run | [image_02692] member 4/5 done | seed=3 | PSNR=15.06 | 17.9s
+12:35:08 INFO    pr_run | [image_02692] member 5/5 done | seed=4 | PSNR=15.88 | 17.3s
+12:35:08 INFO    pr_run | [image_02692] OK | best-FE member=2 | k1=16.60 fe_softmax=18.45 best_single_by_fe=18.23 | 87.4s
+12:35:26 INFO    pr_run | [image_03759] member 1/5 done | seed=0 | PSNR=17.18 | 17.5s
+12:35:43 INFO    pr_run | [image_03759] member 2/5 done | seed=1 | PSNR=18.29 | 17.7s
+12:36:01 INFO    pr_run | [image_03759] member 3/5 done | seed=2 | PSNR=15.45 | 17.5s
+12:36:18 INFO    pr_run | [image_03759] member 4/5 done | seed=3 | PSNR=15.19 | 17.3s
+12:36:36 INFO    pr_run | [image_03759] member 5/5 done | seed=4 | PSNR=17.83 | 17.4s
+12:36:36 INFO    pr_run | [image_03759] OK | best-FE member=1 | k1=17.18 fe_softmax=18.60 best_single_by_fe=18.29 | 87.7s
+12:36:53 INFO    pr_run | [image_03617] member 1/5 done | seed=0 | PSNR=19.60 | 17.3s
+12:37:11 INFO    pr_run | [image_03617] member 2/5 done | seed=1 | PSNR=17.15 | 17.6s
+12:37:28 INFO    pr_run | [image_03617] member 3/5 done | seed=2 | PSNR=19.76 | 17.4s
+12:37:45 INFO    pr_run | [image_03617] member 4/5 done | seed=3 | PSNR=16.09 | 17.0s
+12:38:03 INFO    pr_run | [image_03617] member 5/5 done | seed=4 | PSNR=20.03 | 17.9s
+12:38:04 INFO    pr_run | [image_03617] OK | best-FE member=0 | k1=19.60 fe_softmax=19.87 best_single_by_fe=19.60 | 87.5s
+12:38:22 INFO    pr_run | [image_00288] member 1/5 done | seed=0 | PSNR=24.84 | 17.9s
+12:38:39 INFO    pr_run | [image_00288] member 2/5 done | seed=1 | PSNR=22.40 | 17.1s
+12:38:56 INFO    pr_run | [image_00288] member 3/5 done | seed=2 | PSNR=24.65 | 16.9s
+12:39:13 INFO    pr_run | [image_00288] member 4/5 done | seed=3 | PSNR=24.00 | 17.2s
+12:39:30 INFO    pr_run | [image_00288] member 5/5 done | seed=4 | PSNR=22.86 | 17.1s
+12:39:30 INFO    pr_run | [image_00288] OK | best-FE member=4 | k1=24.84 fe_softmax=24.22 best_single_by_fe=22.86 | 86.6s
+12:39:48 INFO    pr_run | [image_03471] member 1/5 done | seed=0 | PSNR=23.51 | 18.0s
+12:40:06 INFO    pr_run | [image_03471] member 2/5 done | seed=1 | PSNR=22.73 | 17.2s
+12:40:23 INFO    pr_run | [image_03471] member 3/5 done | seed=2 | PSNR=22.29 | 17.3s
+12:40:40 INFO    pr_run | [image_03471] member 4/5 done | seed=3 | PSNR=23.03 | 17.2s
+12:40:57 INFO    pr_run | [image_03471] member 5/5 done | seed=4 | PSNR=22.36 | 17.4s
+12:40:58 INFO    pr_run | [image_03471] OK | best-FE member=3 | k1=23.51 fe_softmax=23.00 best_single_by_fe=23.03 | 87.3s
+12:41:15 INFO    pr_run | [image_08824] member 1/5 done | seed=0 | PSNR=18.15 | 17.2s
+12:41:33 INFO    pr_run | [image_08824] member 2/5 done | seed=1 | PSNR=18.25 | 17.7s
+12:41:50 INFO    pr_run | [image_08824] member 3/5 done | seed=2 | PSNR=18.61 | 17.1s
+12:42:07 INFO    pr_run | [image_08824] member 4/5 done | seed=3 | PSNR=18.96 | 17.6s
+12:42:25 INFO    pr_run | [image_08824] member 5/5 done | seed=4 | PSNR=19.65 | 17.6s
+12:42:25 INFO    pr_run | [image_08824] OK | best-FE member=3 | k1=18.15 fe_softmax=19.49 best_single_by_fe=18.96 | 87.5s
+12:42:43 INFO    pr_run | [image_03066] member 1/5 done | seed=0 | PSNR=19.20 | 17.7s
+12:43:00 INFO    pr_run | [image_03066] member 2/5 done | seed=1 | PSNR=18.56 | 17.1s
+12:43:17 INFO    pr_run | [image_03066] member 3/5 done | seed=2 | PSNR=16.86 | 17.2s
+12:43:35 INFO    pr_run | [image_03066] member 4/5 done | seed=3 | PSNR=19.28 | 17.6s
+12:43:53 INFO    pr_run | [image_03066] member 5/5 done | seed=4 | PSNR=18.15 | 17.8s
+12:43:53 INFO    pr_run | [image_03066] OK | best-FE member=3 | k1=19.20 fe_softmax=19.39 best_single_by_fe=19.28 | 87.6s
+12:44:10 INFO    pr_run | [image_05761] member 1/5 done | seed=0 | PSNR=20.99 | 17.1s
+12:44:27 INFO    pr_run | [image_05761] member 2/5 done | seed=1 | PSNR=20.52 | 17.0s
+12:44:44 INFO    pr_run | [image_05761] member 3/5 done | seed=2 | PSNR=21.78 | 17.0s
+12:45:01 INFO    pr_run | [image_05761] member 4/5 done | seed=3 | PSNR=21.70 | 17.2s
+12:45:18 INFO    pr_run | [image_05761] member 5/5 done | seed=4 | PSNR=20.33 | 17.1s
+12:45:19 INFO    pr_run | [image_05761] OK | best-FE member=3 | k1=20.99 fe_softmax=21.90 best_single_by_fe=21.70 | 85.8s
+12:45:37 INFO    pr_run | [image_04829] member 1/5 done | seed=0 | PSNR=13.63 | 17.8s
+12:45:54 INFO    pr_run | [image_04829] member 2/5 done | seed=1 | PSNR=14.05 | 17.1s
+12:46:11 INFO    pr_run | [image_04829] member 3/5 done | seed=2 | PSNR=13.90 | 17.3s
+12:46:28 INFO    pr_run | [image_04829] member 4/5 done | seed=3 | PSNR=16.58 | 17.2s
+12:46:45 INFO    pr_run | [image_04829] member 5/5 done | seed=4 | PSNR=13.98 | 17.2s
+12:46:46 INFO    pr_run | [image_04829] OK | best-FE member=3 | k1=13.63 fe_softmax=16.06 best_single_by_fe=16.58 | 86.9s
+12:47:03 INFO    pr_run | [image_06428] member 1/5 done | seed=0 | PSNR=17.86 | 17.5s
+12:47:21 INFO    pr_run | [image_06428] member 2/5 done | seed=1 | PSNR=18.15 | 17.3s
+12:47:38 INFO    pr_run | [image_06428] member 3/5 done | seed=2 | PSNR=17.50 | 17.3s
+12:47:55 INFO    pr_run | [image_06428] member 4/5 done | seed=3 | PSNR=16.25 | 17.1s
+12:48:12 INFO    pr_run | [image_06428] member 5/5 done | seed=4 | PSNR=11.15 | 17.4s
+12:48:13 INFO    pr_run | [image_06428] OK | best-FE member=1 | k1=17.86 fe_softmax=18.09 best_single_by_fe=18.15 | 86.9s
+12:48:30 INFO    pr_run | [image_04052] member 1/5 done | seed=0 | PSNR=18.35 | 17.1s
+12:48:48 INFO    pr_run | [image_04052] member 2/5 done | seed=1 | PSNR=19.61 | 17.7s
+12:49:05 INFO    pr_run | [image_04052] member 3/5 done | seed=2 | PSNR=17.27 | 17.2s
+12:49:22 INFO    pr_run | [image_04052] member 4/5 done | seed=3 | PSNR=18.65 | 17.4s
+12:49:40 INFO    pr_run | [image_04052] member 5/5 done | seed=4 | PSNR=19.84 | 17.3s
+12:49:40 INFO    pr_run | [image_04052] OK | best-FE member=4 | k1=18.35 fe_softmax=20.24 best_single_by_fe=19.84 | 87.0s
+12:49:57 INFO    pr_run | [image_08586] member 1/5 done | seed=0 | PSNR=22.88 | 17.5s
+12:50:15 INFO    pr_run | [image_08586] member 2/5 done | seed=1 | PSNR=27.33 | 17.4s
+12:50:32 INFO    pr_run | [image_08586] member 3/5 done | seed=2 | PSNR=28.40 | 17.6s
+12:50:50 INFO    pr_run | [image_08586] member 4/5 done | seed=3 | PSNR=26.91 | 17.7s
+12:51:08 INFO    pr_run | [image_08586] member 5/5 done | seed=4 | PSNR=28.74 | 17.4s
+12:51:08 INFO    pr_run | [image_08586] OK | best-FE member=3 | k1=22.88 fe_softmax=29.09 best_single_by_fe=26.91 | 87.8s
+12:51:25 INFO    pr_run | [image_00202] member 1/5 done | seed=0 | PSNR=23.65 | 17.4s
+12:51:43 INFO    pr_run | [image_00202] member 2/5 done | seed=1 | PSNR=23.09 | 17.5s
+12:52:00 INFO    pr_run | [image_00202] member 3/5 done | seed=2 | PSNR=26.11 | 17.3s
+12:52:18 INFO    pr_run | [image_00202] member 4/5 done | seed=3 | PSNR=24.11 | 17.5s
+12:52:35 INFO    pr_run | [image_00202] member 5/5 done | seed=4 | PSNR=24.69 | 17.1s
+12:52:35 INFO    pr_run | [image_00202] OK | best-FE member=2 | k1=23.65 fe_softmax=25.65 best_single_by_fe=26.11 | 87.1s
+12:52:52 INFO    pr_run | [image_01689] member 1/5 done | seed=0 | PSNR=16.38 | 17.5s
+12:53:10 INFO    pr_run | [image_01689] member 2/5 done | seed=1 | PSNR=16.88 | 17.1s
+12:53:27 INFO    pr_run | [image_01689] member 3/5 done | seed=2 | PSNR=16.61 | 17.6s
+12:53:44 INFO    pr_run | [image_01689] member 4/5 done | seed=3 | PSNR=14.89 | 17.2s
+12:54:02 INFO    pr_run | [image_01689] member 5/5 done | seed=4 | PSNR=16.11 | 17.3s
+12:54:02 INFO    pr_run | [image_01689] OK | best-FE member=3 | k1=16.38 fe_softmax=16.44 best_single_by_fe=14.89 | 87.0s
+12:54:19 INFO    pr_run | [image_05819] member 1/5 done | seed=0 | PSNR=21.11 | 17.1s
+12:54:38 INFO    pr_run | [image_05819] member 2/5 done | seed=1 | PSNR=18.98 | 18.6s
+12:54:55 INFO    pr_run | [image_05819] member 3/5 done | seed=2 | PSNR=21.05 | 17.1s
+12:55:12 INFO    pr_run | [image_05819] member 4/5 done | seed=3 | PSNR=19.48 | 17.7s
+12:55:31 INFO    pr_run | [image_05819] member 5/5 done | seed=4 | PSNR=20.73 | 18.6s
+12:55:32 INFO    pr_run | [image_05819] OK | best-FE member=2 | k1=21.11 fe_softmax=21.18 best_single_by_fe=21.05 | 89.4s
+12:55:52 INFO    pr_run | [image_02511] member 1/5 done | seed=0 | PSNR=14.47 | 20.1s
+12:56:12 INFO    pr_run | [image_02511] member 2/5 done | seed=1 | PSNR=14.67 | 20.4s
+12:56:32 INFO    pr_run | [image_02511] member 3/5 done | seed=2 | PSNR=14.17 | 19.9s
+12:56:52 INFO    pr_run | [image_02511] member 4/5 done | seed=3 | PSNR=13.64 | 19.9s
+12:57:12 INFO    pr_run | [image_02511] member 5/5 done | seed=4 | PSNR=14.52 | 19.6s
+12:57:12 INFO    pr_run | [image_02511] OK | best-FE member=4 | k1=14.47 fe_softmax=14.83 best_single_by_fe=14.52 | 100.3s
+12:57:31 INFO    pr_run | [image_06004] member 1/5 done | seed=0 | PSNR=14.74 | 19.2s
+12:57:52 INFO    pr_run | [image_06004] member 2/5 done | seed=1 | PSNR=18.07 | 20.7s
+12:58:13 INFO    pr_run | [image_06004] member 3/5 done | seed=2 | PSNR=17.97 | 20.9s
+12:58:31 INFO    pr_run | [image_06004] member 4/5 done | seed=3 | PSNR=18.79 | 18.2s
+12:58:51 INFO    pr_run | [image_06004] member 5/5 done | seed=4 | PSNR=17.95 | 20.4s
+12:58:52 INFO    pr_run | [image_06004] OK | best-FE member=3 | k1=14.74 fe_softmax=18.48 best_single_by_fe=18.79 | 99.7s
+12:59:11 INFO    pr_run | [image_08159] member 1/5 done | seed=0 | PSNR=27.91 | 19.5s
+12:59:31 INFO    pr_run | [image_08159] member 2/5 done | seed=1 | PSNR=27.03 | 19.9s
+12:59:51 INFO    pr_run | [image_08159] member 3/5 done | seed=2 | PSNR=22.53 | 20.2s
+13:00:12 INFO    pr_run | [image_08159] member 4/5 done | seed=3 | PSNR=27.26 | 20.4s
+13:00:30 INFO    pr_run | [image_08159] member 5/5 done | seed=4 | PSNR=26.29 | 18.6s
+13:00:31 INFO    pr_run | [image_08159] OK | best-FE member=1 | k1=27.91 fe_softmax=28.53 best_single_by_fe=27.03 | 99.0s
+13:00:50 INFO    pr_run | [image_05642] member 1/5 done | seed=0 | PSNR=21.07 | 19.0s
+13:01:08 INFO    pr_run | [image_05642] member 2/5 done | seed=1 | PSNR=24.58 | 18.5s
+13:01:27 INFO    pr_run | [image_05642] member 3/5 done | seed=2 | PSNR=21.71 | 19.0s
+13:01:46 INFO    pr_run | [image_05642] member 4/5 done | seed=3 | PSNR=21.28 | 18.3s
+13:02:04 INFO    pr_run | [image_05642] member 5/5 done | seed=4 | PSNR=21.46 | 18.8s
+13:02:05 INFO    pr_run | [image_05642] OK | best-FE member=1 | k1=21.07 fe_softmax=23.96 best_single_by_fe=24.58 | 93.9s
+13:02:24 INFO    pr_run | [image_09320] member 1/5 done | seed=0 | PSNR=15.58 | 19.1s
+13:02:43 INFO    pr_run | [image_09320] member 2/5 done | seed=1 | PSNR=19.24 | 18.9s
+13:03:02 INFO    pr_run | [image_09320] member 3/5 done | seed=2 | PSNR=21.71 | 19.0s
+13:03:20 INFO    pr_run | [image_09320] member 4/5 done | seed=3 | PSNR=20.16 | 18.6s
+13:03:39 INFO    pr_run | [image_09320] member 5/5 done | seed=4 | PSNR=21.31 | 19.1s
+13:03:40 INFO    pr_run | [image_09320] OK | best-FE member=3 | k1=15.58 fe_softmax=21.24 best_single_by_fe=20.16 | 95.1s
+13:03:59 INFO    pr_run | [image_08479] member 1/5 done | seed=0 | PSNR=18.38 | 18.8s
+13:04:18 INFO    pr_run | [image_08479] member 2/5 done | seed=1 | PSNR=17.83 | 18.9s
+13:04:36 INFO    pr_run | [image_08479] member 3/5 done | seed=2 | PSNR=19.42 | 18.7s
+13:04:55 INFO    pr_run | [image_08479] member 4/5 done | seed=3 | PSNR=19.65 | 18.7s
+13:05:14 INFO    pr_run | [image_08479] member 5/5 done | seed=4 | PSNR=24.17 | 19.3s
+13:05:15 INFO    pr_run | [image_08479] OK | best-FE member=4 | k1=18.38 fe_softmax=24.19 best_single_by_fe=24.17 | 94.7s
+13:05:34 INFO    pr_run | [image_04131] member 1/5 done | seed=0 | PSNR=20.30 | 19.1s
+13:05:52 INFO    pr_run | [image_04131] member 2/5 done | seed=1 | PSNR=21.66 | 18.0s
+13:06:09 INFO    pr_run | [image_04131] member 3/5 done | seed=2 | PSNR=21.43 | 17.7s
+13:06:27 INFO    pr_run | [image_04131] member 4/5 done | seed=3 | PSNR=23.29 | 17.9s
+13:06:46 INFO    pr_run | [image_04131] member 5/5 done | seed=4 | PSNR=20.62 | 18.9s
+13:06:47 INFO    pr_run | [image_04131] OK | best-FE member=3 | k1=20.30 fe_softmax=21.96 best_single_by_fe=23.29 | 91.9s
+13:07:04 INFO    pr_run | [image_09324] member 1/5 done | seed=0 | PSNR=25.09 | 17.8s
+13:07:23 INFO    pr_run | [image_09324] member 2/5 done | seed=1 | PSNR=23.18 | 18.7s
+13:07:41 INFO    pr_run | [image_09324] member 3/5 done | seed=2 | PSNR=24.82 | 17.8s
+13:08:00 INFO    pr_run | [image_09324] member 4/5 done | seed=3 | PSNR=22.11 | 18.6s
+13:08:17 INFO    pr_run | [image_09324] member 5/5 done | seed=4 | PSNR=22.77 | 17.8s
+13:08:18 INFO    pr_run | [image_09324] OK | best-FE member=0 | k1=25.09 fe_softmax=25.99 best_single_by_fe=25.09 | 91.1s
+13:08:18 INFO    pr_run | Done. ok=50 (skipped 0) failed=0 of 50

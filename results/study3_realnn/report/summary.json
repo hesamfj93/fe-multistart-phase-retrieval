@@ -1,0 +1,230 @@
+{
+  "tests": [
+    {
+      "id": "R1",
+      "level": "moderate",
+      "comparison": "real-nonnegative FE-softmax - complex-model FE-softmax",
+      "n": 50,
+      "mean": -0.3858980417251587,
+      "ci": [
+        -0.8862431770732693,
+        0.11444709362295197
+      ],
+      "median": -0.49273014068603516,
+      "first_better": 20,
+      "second_better": 30,
+      "p_wilcoxon": 0.056738698656332076,
+      "p_holm": 0.05796855267162826,
+      "decision": "no claim"
+    },
+    {
+      "id": "R2",
+      "level": "strong",
+      "comparison": "real-nonnegative FE-softmax - complex-model FE-softmax",
+      "n": 50,
+      "mean": -0.39800300598144533,
+      "ci": [
+        -0.8986065142826439,
+        0.10260050231975326
+      ],
+      "median": -0.4872584342956543,
+      "first_better": 15,
+      "second_better": 35,
+      "p_wilcoxon": 0.02898427633581413,
+      "p_holm": 0.05796855267162826,
+      "decision": "no claim"
+    },
+    {
+      "id": "R3",
+      "level": "moderate",
+      "comparison": "real-nonnegative FE-softmax - HIO real+nonneg best of 81",
+      "n": 50,
+      "mean": -24.393095588684083,
+      "ci": [
+        -25.88661978305855,
+        -22.899571394309618
+      ],
+      "median": -25.581114292144775,
+      "first_better": 0,
+      "second_better": 50,
+      "p_wilcoxon": 1.7763568394002505e-15,
+      "p_holm": 1.0658141036401503e-14,
+      "decision": "second better"
+    },
+    {
+      "id": "R4",
+      "level": "strong",
+      "comparison": "real-nonnegative FE-softmax - HIO real+nonneg best of 81",
+      "n": 50,
+      "mean": -12.092391324043273,
+      "ci": [
+        -13.559160963298448,
+        -10.625621684788099
+      ],
+      "median": -13.09016227722168,
+      "first_better": 0,
+      "second_better": 50,
+      "p_wilcoxon": 1.7763568394002505e-15,
+      "p_holm": 1.0658141036401503e-14,
+      "decision": "second better"
+    },
+    {
+      "id": "R5",
+      "level": "moderate",
+      "comparison": "real-nonnegative FE-softmax - real-nonnegative K=1",
+      "n": 50,
+      "mean": 1.760236668586731,
+      "ci": [
+        1.1333449720001947,
+        2.3871283651732673
+      ],
+      "median": 1.269555687904358,
+      "first_better": 42,
+      "second_better": 8,
+      "p_wilcoxon": 1.9077969426462005e-08,
+      "p_holm": 5.7233908279386014e-08,
+      "decision": "first better"
+    },
+    {
+      "id": "R6",
+      "level": "strong",
+      "comparison": "real-nonnegative FE-softmax - real-nonnegative K=1",
+      "n": 50,
+      "mean": 2.0932804584503173,
+      "ci": [
+        1.345635570471846,
+        2.8409253464287887
+      ],
+      "median": 1.322540044784546,
+      "first_better": 45,
+      "second_better": 5,
+      "p_wilcoxon": 1.7568968502246207e-09,
+      "p_holm": 7.027587400898483e-09,
+      "decision": "first better"
+    }
+  ],
+  "descriptive": {
+    "moderate": {
+      "real-nonnegative K=1": {
+        "mean": 18.524622654914857,
+        "sd": 3.5109626888175876,
+        "median": 17.970247268676758,
+        "failures": 9
+      },
+      "real-nonnegative selection": {
+        "mean": 19.991838908195497,
+        "sd": 3.176714980669052,
+        "median": 19.579670429229736,
+        "failures": 5
+      },
+      "real-nonnegative FE-softmax": {
+        "mean": 20.284859323501585,
+        "sd": 3.269341507033846,
+        "median": 19.869308471679688,
+        "failures": 2
+      },
+      "complex-model FE-softmax": {
+        "mean": 20.670757365226745,
+        "sd": 3.0332664751269327,
+        "median": 19.719815254211426,
+        "failures": 1
+      },
+      "HIO best of 81": {
+        "mean": 44.67795491218567,
+        "sd": 5.2807016816769385,
+        "median": 45.24038076400757,
+        "failures": 0
+      },
+      "Net-ADM FE-softmax": {
+        "mean": 26.65004434585571,
+        "sd": 4.185412858450003,
+        "median": 26.528407335281372,
+        "failures": 1
+      },
+      "real-nonnegative FE-softmax - Net-ADM FE-softmax": {
+        "n": 50,
+        "mean": -6.365185022354126,
+        "ci": [
+          -7.5099566802874484,
+          -5.2204133644208035
+        ],
+        "median": -7.055148482322693,
+        "first_better": 3,
+        "second_better": 47,
+        "p_wilcoxon": 6.590283874174929e-13
+      },
+      "median start FE real-nonnegative": 0.2342834770679474,
+      "median start FE complex model": 0.2591463476419449,
+      "s per image real-nonnegative": 88.89750829599274,
+      "s per image complex model (Study 3)": 276.4311132359988,
+      "images with identical measurement": 50,
+      "object check": {
+        "max_abs_imag": 0.0,
+        "min_real": 0.0
+      }
+    },
+    "strong": {
+      "real-nonnegative K=1": {
+        "mean": 18.194003844261168,
+        "sd": 3.704795058299303,
+        "median": 18.089463114738464,
+        "failures": 13
+      },
+      "real-nonnegative selection": {
+        "mean": 20.24686086177826,
+        "sd": 3.2051345356792464,
+        "median": 19.62592840194702,
+        "failures": 3
+      },
+      "real-nonnegative FE-softmax": {
+        "mean": 20.287284302711488,
+        "sd": 3.1719993377749356,
+        "median": 19.524386525154114,
+        "failures": 2
+      },
+      "complex-model FE-softmax": {
+        "mean": 20.68528730869293,
+        "sd": 3.472565253497748,
+        "median": 20.25686502456665,
+        "failures": 2
+      },
+      "HIO best of 81": {
+        "mean": 32.37967562675476,
+        "sd": 5.569103983102595,
+        "median": 32.863630056381226,
+        "failures": 0
+      },
+      "Net-ADM FE-softmax": {
+        "mean": 22.79815356731415,
+        "sd": 2.595392569916105,
+        "median": 22.49313712120056,
+        "failures": 0
+      },
+      "real-nonnegative FE-softmax - Net-ADM FE-softmax": {
+        "n": 50,
+        "mean": -2.510869264602661,
+        "ci": [
+          -3.1777301331088883,
+          -1.844008396096434
+        ],
+        "median": -2.130531668663025,
+        "first_better": 9,
+        "second_better": 41,
+        "p_wilcoxon": 1.192391962945294e-09
+      },
+      "median start FE real-nonnegative": 0.2895326316356659,
+      "median start FE complex model": 0.2731626182794571,
+      "s per image real-nonnegative": 95.53453182400438,
+      "s per image complex model (Study 3)": 270.2342461000022,
+      "images with identical measurement": 50,
+      "object check": {
+        "max_abs_imag": 0.0,
+        "min_real": 0.0
+      }
+    }
+  },
+  "repeat": {
+    "images": 0
+  },
+  "selftest": false
+}
