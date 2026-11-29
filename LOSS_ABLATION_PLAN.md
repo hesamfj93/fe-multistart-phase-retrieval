@@ -35,7 +35,7 @@ The questions: does an amplitude loss, the misfit that FE measures, make the sta
 The twelve runs are `configs/loss_ablation/{real,complex}_{frozen,intflat,amp,ampflat01,ampflat,ampflat10}.yaml`; each sets `experiment.save_member_logs: true`, which writes the optimization trajectory of every start (below). `tests/test_loss_ablation.py` checks:
 - that each file equals its base configuration (`stage2_mnist_dev8.yaml` or `stage3_complex_dev.yaml`) except for the declared trainer keys, the output folder and the trajectory flag;
 - that the amplitude loss equals 0.5 FE^2 mean(y), is zero at the truth and has a finite gradient at a zero field;
-- that 20 CPU iterations of the frozen design reproduce the loss trajectory recorded with the code before the amplitude loss and the diagnostics were added (`tests/data/loss_ablation_frozen_trajectory.json`, `scripts/loss_ablation_fixture.py`), to a relative tolerance of 1e-4 that allows for other CPUs and math libraries, and that the diagnostics are recorded;
+- that 20 CPU iterations of the frozen design reproduce the loss trajectory recorded with the code before the amplitude loss and the diagnostics were added (`tests/data/loss_ablation_frozen_trajectory.json`, `scripts/loss_ablation_fixture.py`), to a relative tolerance of 1e-4 that allows for other CPUs and math libraries, and that the diagnostics are recorded (changed by deviation 1);
 - the decision rule, the treatment of non-finite values and of incomplete runs, and the trajectory summary in the report script.
 
 Before freezing, `amp` and `ampflat` with the first constant (version 1), and `ampflat` and `intflat` with the trajectory flag (version 2), were run for 30 iterations on one development image on CPU, only to check that they complete and write their files; no result of these checks was looked at.
@@ -94,4 +94,4 @@ python scripts\loss_ablation_report.py --root results\loss_ablation --stored res
 
 ## Deviations
 
-None so far.
+1. **2026-11-29, before any run: regression check.** The test above compared 20 CPU iterations of the frozen design with a trajectory recorded on the Linux CPU of the cloud workspace. On the Windows CPU of the laptop the first loss agreed to a relative 1e-7, but the trajectories then drifted apart by floating-point differences between math libraries (relative 1e-4 at iteration 2, 2.6e-3 at iteration 4), and the test failed; the run script stopped before the registration and before any run. The test now compares only the first loss with the stored value (relative tolerance 1e-5). The full trajectory and the final reconstruction are compared, with exact equality, between the code before the change (commit `e742e81`) and the frozen code on the same machine by `scripts/loss_ablation_regression_check.py`, which the run script calls after the tests and before any run; a 1e-6 relative change of the data loss makes it fail. No setting, variant, threshold or outcome changed.

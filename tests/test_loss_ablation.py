@@ -60,10 +60,15 @@ def test_amplitude_loss_gradient_is_finite_at_zero_field():
     assert torch.isfinite(z.grad.real).all() and torch.isfinite(z.grad.imag).all()
 
 
-def test_frozen_design_reproduces_its_loss_trajectory_from_before_the_change():
-    """20 CPU iterations of the frozen design match the trajectory recorded with the code before the
-    amplitude loss was added (scripts/loss_ablation_fixture.py). The tolerance allows for differences
-    between CPUs and math libraries; any change of the loss or of the loop changes the values far more."""
+def test_frozen_design_reproduces_its_first_loss_from_before_the_change():
+    """The first loss of the frozen design (initial network, before any update) matches the value recorded
+    with the code before the amplitude loss was added (scripts/loss_ablation_fixture.py), to 1e-5.
+
+    Deviation 1 of LOSS_ABLATION_PLAN.md: the later iterations are not compared with the stored values,
+    because on another CPU and math library they drift apart by floating-point differences (relative
+    1e-4 at iteration 2 and 2.6e-3 at iteration 4 on the laptop used for the runs). The full trajectory
+    is compared between the old and the new code on the same machine by
+    scripts/loss_ablation_regression_check.py, which requires exact equality."""
     ref = json.loads((REPO / "tests" / "data" / "loss_ablation_frozen_trajectory.json").read_text())
     torch.set_num_threads(1)
     cfg = yaml.safe_load((REPO / "configs" / "loss_ablation" / "real_frozen.yaml").read_text(encoding="utf-8"))
@@ -71,8 +76,7 @@ def test_frozen_design_reproduces_its_loss_trajectory_from_before_the_change():
     tc = TrainerConfig(**{k: v for k, v in t.items() if k in TrainerConfig.__dataclass_fields__})
     y = torch.from_numpy(np.load(REPO / "results" / "spectral_ablation" / "real_frozen" / "per_image" / ref["image"] / "members.npz")["measurement"]).float()
     rec, log = train_member(EnsembleMember(MemberSpec(out_h=32, out_w=32, seed=0), device="cpu"), y, tc, device="cpu")
-    assert np.allclose(log.loss_total, ref["loss_total"], rtol=1e-4, atol=0)
-    assert float(rec.abs().sum()) == pytest.approx(ref["recon_abs_sum"], rel=1e-4)
+    assert log.loss_total[0] == pytest.approx(ref["loss_total"][0], rel=1e-5)
     # diagnostics of version 2 of the plan: recorded, without changing the trajectory above
     assert len(log.grad_norm) == len(log.steps) == 20 and all(g > 0 for g in log.grad_norm)
     assert 0 <= log.clipped_iterations <= 20
