@@ -1,0 +1,51 @@
+14:39:04 INFO    pr_run | Device: cuda | split: dev | output: C:\Users\PcKala.org\phase_retrieval_untrained\fe-multistart-lossabl\results\loss_ablation\complex_frozen
+14:39:04 INFO    pr_run | 8 images, K=5, T=0.05, overlap_with_dev=None
+14:39:33 INFO    pr_run | [image_00429] member 1/5 done | seed=0 | PSNR=11.57 | 29.4s
+14:40:01 INFO    pr_run | [image_00429] member 2/5 done | seed=1 | PSNR=11.51 | 28.1s
+14:40:31 INFO    pr_run | [image_00429] member 3/5 done | seed=2 | PSNR=13.56 | 29.0s
+14:41:00 INFO    pr_run | [image_00429] member 4/5 done | seed=3 | PSNR=12.61 | 29.2s
+14:41:28 INFO    pr_run | [image_00429] member 5/5 done | seed=4 | PSNR=11.95 | 28.3s
+14:41:29 INFO    pr_run | [image_00429] OK | best-FE member=2 | k1=11.57 fe_softmax=13.48 best_single_by_fe=13.56 | 145.0s
+14:41:56 INFO    pr_run | [image_01729] member 1/5 done | seed=0 | PSNR=14.86 | 27.0s
+14:42:23 INFO    pr_run | [image_01729] member 2/5 done | seed=1 | PSNR=16.36 | 26.6s
+14:42:49 INFO    pr_run | [image_01729] member 3/5 done | seed=2 | PSNR=24.34 | 26.7s
+14:43:16 INFO    pr_run | [image_01729] member 4/5 done | seed=3 | PSNR=22.72 | 26.9s
+14:43:43 INFO    pr_run | [image_01729] member 5/5 done | seed=4 | PSNR=16.50 | 26.7s
+14:43:43 INFO    pr_run | [image_01729] OK | best-FE member=2 | k1=14.86 fe_softmax=24.94 best_single_by_fe=24.34 | 134.1s
+14:44:10 INFO    pr_run | [image_01917] member 1/5 done | seed=0 | PSNR=18.21 | 26.6s
+14:44:36 INFO    pr_run | [image_01917] member 2/5 done | seed=1 | PSNR=12.11 | 26.4s
+14:45:05 INFO    pr_run | [image_01917] member 3/5 done | seed=2 | PSNR=11.82 | 28.5s
+14:45:33 INFO    pr_run | [image_01917] member 4/5 done | seed=3 | PSNR=19.23 | 28.4s
+14:46:01 INFO    pr_run | [image_01917] member 5/5 done | seed=4 | PSNR=9.49 | 28.4s
+14:46:02 INFO    pr_run | [image_01917] OK | best-FE member=3 | k1=18.21 fe_softmax=18.28 best_single_by_fe=19.23 | 138.5s
+14:46:30 INFO    pr_run | [image_02890] member 1/5 done | seed=0 | PSNR=14.51 | 28.5s
+14:46:59 INFO    pr_run | [image_02890] member 2/5 done | seed=1 | PSNR=21.68 | 28.3s
+14:47:27 INFO    pr_run | [image_02890] member 3/5 done | seed=2 | PSNR=15.20 | 28.3s
+14:47:55 INFO    pr_run | [image_02890] member 4/5 done | seed=3 | PSNR=20.50 | 28.3s
+14:48:24 INFO    pr_run | [image_02890] member 5/5 done | seed=4 | PSNR=20.93 | 28.3s
+14:48:24 INFO    pr_run | [image_02890] OK | best-FE member=1 | k1=14.51 fe_softmax=21.71 best_single_by_fe=21.68 | 142.0s
+14:48:52 INFO    pr_run | [image_04919] member 1/5 done | seed=0 | PSNR=15.68 | 28.6s
+14:49:21 INFO    pr_run | [image_04919] member 2/5 done | seed=1 | PSNR=19.51 | 28.5s
+14:49:49 INFO    pr_run | [image_04919] member 3/5 done | seed=2 | PSNR=18.50 | 28.1s
+14:50:17 INFO    pr_run | [image_04919] member 4/5 done | seed=3 | PSNR=13.05 | 28.1s
+14:50:45 INFO    pr_run | [image_04919] member 5/5 done | seed=4 | PSNR=15.27 | 28.2s
+14:50:46 INFO    pr_run | [image_04919] OK | best-FE member=1 | k1=15.68 fe_softmax=18.71 best_single_by_fe=19.51 | 141.9s
+14:51:14 INFO    pr_run | [image_06044] member 1/5 done | seed=0 | PSNR=21.76 | 28.1s
+14:51:42 INFO    pr_run | [image_06044] member 2/5 done | seed=1 | PSNR=13.06 | 28.2s
+14:52:10 INFO    pr_run | [image_06044] member 3/5 done | seed=2 | PSNR=14.78 | 28.3s
+14:52:38 INFO    pr_run | [image_06044] member 4/5 done | seed=3 | PSNR=20.91 | 28.1s
+14:53:07 INFO    pr_run | [image_06044] member 5/5 done | seed=4 | PSNR=22.42 | 28.4s
+14:53:07 INFO    pr_run | [image_06044] OK | best-FE member=4 | k1=21.76 fe_softmax=22.81 best_single_by_fe=22.42 | 141.3s
+14:53:36 INFO    pr_run | [image_07532] member 1/5 done | seed=0 | PSNR=20.50 | 28.5s
+14:54:04 INFO    pr_run | [image_07532] member 2/5 done | seed=1 | PSNR=15.47 | 28.4s
+14:54:32 INFO    pr_run | [image_07532] member 3/5 done | seed=2 | PSNR=10.40 | 28.1s
+14:54:59 INFO    pr_run | [image_07532] member 4/5 done | seed=3 | PSNR=10.70 | 26.7s
+14:55:26 INFO    pr_run | [image_07532] member 5/5 done | seed=4 | PSNR=13.76 | 26.4s
+14:55:26 INFO    pr_run | [image_07532] OK | best-FE member=0 | k1=20.50 fe_softmax=20.55 best_single_by_fe=20.50 | 138.5s
+14:55:53 INFO    pr_run | [image_09399] member 1/5 done | seed=0 | PSNR=10.33 | 26.7s
+14:56:19 INFO    pr_run | [image_09399] member 2/5 done | seed=1 | PSNR=17.49 | 26.6s
+14:56:46 INFO    pr_run | [image_09399] member 3/5 done | seed=2 | PSNR=24.91 | 26.5s
+14:57:12 INFO    pr_run | [image_09399] member 4/5 done | seed=3 | PSNR=11.45 | 26.6s
+14:57:39 INFO    pr_run | [image_09399] member 5/5 done | seed=4 | PSNR=24.36 | 26.6s
+14:57:39 INFO    pr_run | [image_09399] OK | best-FE member=4 | k1=10.33 fe_softmax=25.67 best_single_by_fe=24.36 | 133.4s
+14:57:39 INFO    pr_run | Done. ok=8 (skipped 0) failed=0 of 8
