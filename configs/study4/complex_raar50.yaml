@@ -1,0 +1,40 @@
+# STUDY4_PLAN.md: complex_raar50, RAAR with shrinkwrap, 50 starts (K of Study 3, equal wall time), noiseless, held-out ranks 150-199 (positions 350-399) of splits/mnist_test_heldout3_indices.csv.
+# Equal to configs/study3/complex_raar50_moderate.yaml except experiment.name, experiment.output_dir, the image range and the measurement (measurement.noise_model = none, noise_level = 0).
+experiment:
+  name: study4_complex_raar50
+  output_dir: results/study4/complex_raar50
+  seed: 0
+  device: auto
+dataset:
+  name: mnist
+  split: test
+  protocol_split: heldout3
+  splits_dir: splits
+  n_images: 50
+  rank_start: 150
+  size: 32
+  root: ./data
+  object:
+    class: complex
+    phase_sigma_px: 3.0
+    phase_max_rad: 1.5707963267948966
+    phase_seed_offset: 1000003
+measurement:
+  oversample: 2
+  noise_model: none
+  noise_level: 0.0
+  noise_seed: 0
+baselines:
+  algorithms:
+  - raar
+  constraints:
+  - shrinkwrap
+  starts: 50
+  base_seed: 0
+  iterations: 5000
+  er_iterations: 200
+  hio_beta: 0.9
+  raar_beta: 0.87
+evaluation:
+  failure_psnr_db: 15.0
+  auroc_min_per_class: 5

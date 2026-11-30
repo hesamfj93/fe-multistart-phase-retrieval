@@ -1,0 +1,35 @@
+# STUDY4_PLAN.md: real_hio81, HIO with the real and nonnegative constraint, 81 starts (K of Study 3, equal wall time), noiseless, held-out ranks 50-99 (positions 250-299) of splits/mnist_test_heldout3_indices.csv.
+# Equal to configs/study3/real_hio81_moderate.yaml except experiment.name, experiment.output_dir, the image range and the measurement (measurement.noise_model = none, noise_level = 0).
+experiment:
+  name: study4_real_hio81
+  output_dir: results/study4/real_hio81
+  seed: 0
+  device: auto
+dataset:
+  name: mnist
+  split: test
+  protocol_split: heldout3
+  splits_dir: splits
+  n_images: 50
+  rank_start: 50
+  size: 32
+  root: ./data
+measurement:
+  oversample: 2
+  noise_model: none
+  noise_level: 0.0
+  noise_seed: 0
+baselines:
+  algorithms:
+  - hio
+  constraints:
+  - real_nonneg
+  starts: 81
+  base_seed: 0
+  iterations: 5000
+  er_iterations: 200
+  hio_beta: 0.9
+  raar_beta: 0.87
+evaluation:
+  failure_psnr_db: 15.0
+  auroc_min_per_class: 5
